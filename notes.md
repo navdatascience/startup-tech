@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## November 28, 2026 — Startup Tech — Saturday, November 28, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-ff1a7e5d-209c-4457-b246-61092a4a69e0.mp3
+- Length: ~7 minutes
+- Transcript: [transcripts/2026-11-28.md](transcripts/2026-11-28.md)
+- Summary: George Lampropoulos repeated one niche app playbook across wrestling, boxing and fitness to about one hundred twenty thousand dollars a month; Greg Isenberg tests Gemini 4 Argon for voice-matched marketing, print-ready product customizers and free boring software; Andrew Warner rounds up seven Claude desktop apps in practice.
+
+- Starter Story (Nov 25, 2026): "I Built 3 Apps to $100K/month: This is My Playbook" — George Lampropoulos took Wrestle AI from about $17,000/month a year ago to three apps (wrestling, boxing, fitness) doing about $117,000 in the last 28 days, about 50,000 downloads this month and about 11,000 paying users; wrestling is seasonal (November to February) so he cloned the concept into boxing; wrestling grew on influencers alone to about $40K best months, newer apps launched with paid ads from day one, boxing works with about eight creators, fitness app has one equity-holding influencer making ad creatives; playbook is intuitive UI (the mom test), tracking optimized for purchases not installs, at least $100/day ad tests, and price testing before onboarding rebuilds; used as the cold open
+- Greg Isenberg / Startup Ideas Podcast (Oct 15, 2026): "Gemini 4 Argon: AI Marketing, 3D Printing and SaaS" — covered today because Greg has posted no newer uncovered video (robots Nov 23 covered Nov 24, Muse connectors covered Nov 26, roll-ups covered Nov 27); seven days testing Argon sorted into vibe marketing (rebuilt his $200K holding-company website; voice skill built from his posts, newsletters and videos; references beat blank-page prompts), vibe manufacturing (Shopify product customizer exporting print-ready STL files, espresso portafilter station demo; applied idea: setup fee plus margin share for merchants selling personalizable products, printed on demand), and boring SaaS (free commercial cleaning quote generator handling margin math, given away free to attract buyers then upsell); full access needs the $250/month Ultra plan per the episode summaries
+- The Next New Thing AI (Andrew Warner, Nov 26, 2026): "Claude Apps in Practice" — seven Claude desktop app demos: Andrew's Think Out Loud voice-notes tool moved into the Mac menu bar; Brock Mesarich's Blip desktop companion with calendar and email reminders; a Higgsfield clips form turning a short idea into a generated clip; a Focus Mode timer that closes distracting apps; Bart Slodyczka's layered image editor editable by hand or in chat plus the Vitals system-stats menu bar app; Nick Saraev's 3D office planner installed as an app and shared with teammates; the permission lesson is to grant the smallest access that does the job (install, menu bar presence, connectors, and full computer access are separate decisions)
+- Takeaway: repeat the move that already works in an adjacent niche — George repeated one app concept across sports, Greg repeated one model workflow across marketing, manufacturing and quoting, and the desktop builders put one small personal tool one click closer
+
+---
+
 ## November 27, 2026 — Startup Tech — Friday, November 27, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-2264de0f-4b0b-4989-b69e-bdcdb1f6e397.mp3
