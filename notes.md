@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## November 29, 2026 — Startup Tech — Sunday, November 29, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-73a316da-9a0e-4032-afc7-5995e6f9f75f.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-11-29.md](transcripts/2026-11-29.md)
+- Summary: Max and Alex on Push Scroll, the app validated by a fake demo video before any code, a five-check framework for fifty thousand dollar a month app ideas, and Riverside's four podcast agents
+
+- Starter Story (Oct 30, 2026): "We turned one video into a $30K/month app" — Alejandro and Mario built Push Scroll, an app that makes you do push-ups to unlock social media; validated with a fake demo video (80,000 views, ~500 comments) before writing code, built v1 in ~2 weeks, ~300,000 downloads and ~4,000 paying customers in four months, hard paywall ~$30/year, all early growth organic; used as the cold open
+- Greg Isenberg / Startup Ideas Podcast (uncovered deep-dive; Greg has posted nothing newer than the Nov 23, 2026 robots episode covered Nov 24): "$50K/month Mobile App Ideas So Good You'll Quit Your Job" — eight little-known apps at ~$50K/month each (AI video generator, Bible note-taker ~$60K in 30 days, home decor visualizer, Vinyl Snap pricing scanner, Menu Fit, LangLearn tutor); the 50K MRR framework: group that spends money, repeating problem, visual input (photo/video/scan), accuracy matters, bad existing tools; applied idea: card/sneaker/camera pricing scanner, one camera screen + lookup + price range, free scan allowance then subscription
+- The Next New Thing AI (Andrew Warner with Kendall Breitman, Nov 24, 2026): "I let AI agents run my entire podcast" — Riverside's four AI agents in depth (Producer: questions, invite, studio prep; Editor: reviewable rough cut, pause/cut suggestions, sound cleanup, branding; Clipper: standalone short clips; Marketer: draft copy/show notes and scheduled post only after human confirmation); builder lesson: sell one reviewable handoff in a content chain as a done-for-you service. Covered today as a standalone deep-dive (previously only a brief segment mention on Nov 27)
+- Takeaway: film a 60-second fake demo before building; count stranger comments asking where to get it; if demand shows, ship the three-screen version to that same audience
+
+---
+
 ## November 28, 2026 — Startup Tech — Saturday, November 28, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-ff1a7e5d-209c-4457-b246-61092a4a69e0.mp3
