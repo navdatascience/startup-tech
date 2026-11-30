@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## November 30, 2026 — Startup Tech — Monday, November 30, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-10b772c8-cd03-4c63-b487-dad968ec958b.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2026-11-30.md](transcripts/2026-11-30.md)
+- Summary: Packager's 0K/month Intune tool validated for free, 23 business opportunities from old problems, and ten open-source projects that replace paid software.
+
+- Starter Story (short listed Nov 27, 2026, plus detailed case-study breakdown): "How to validate $60K/month ideas" — Mark's validation lens: someone has almost certainly had your idea before, so judge whether you can build a better product or market better than the competition, and bet on organic short-form content; detailed case study: Thomas Mahony built Packager, a browser tool that packages and deploys apps into Microsoft Intune in one click, to about $60,000/month; he lived the pain as an IT admin (an hour or more per app), confirmed dozens of forum complaints, launched a free minimum viable product on Reddit for honest feedback, then charged $25/month; distribution after Reddit came from partnerships with Microsoft MVPs making demos for exactly his buyers; simple stack (no-code front end, serverless back end); used as the cold open
+- Greg Isenberg (post compiled Nov 23, 2026, via AGI Hunt summary): "23 biggest business opportunities right now" — thesis: use new technology to cut costs while solving old real-world problems, beyond AI software; AI-specific picks covered in depth today: AI for cloud-averse enterprises (hospitals, law firms, defense contractors that cannot upload confidential data; private deployment and local models), AI for government contracts (automating hundreds of pages of request-for-proposal paperwork so small businesses can compete), hyper-local news run solo, and pro-grade amateur sports (auto-highlights, stats, rankings); behaviour shifts behind the rest of the list: solo living near three in ten households, alcohol-free nightlife, pet economy, undigitised physical workplaces, outcome-based pricing; applied idea: a government-contract paperwork helper for one trade, done by hand for the first clients, setup fee plus a monthly retainer, then productise the checklist
+- The Next New Thing AI (Andrew Warner with Adam Brakhane, Nov 27, 2026): "Open Source: Adobe, browser gets past blocks, Apple's design style, and more" — ten open-source projects that can replace paid software and give agents more capability; named picks covered today: ArtCraft Suite (free alternatives to Adobe and office tools), Awesome Design MD (brand design files formatted for AI tools), Every App (self-hosted business apps in one place), REA (reverse engineering software and video), Open Design (an AI design workspace), Camoufox (a stealth browser that gets past blocks), and Coolify (self-hosted hosting); builder lesson: the money is rarely in the free tool itself, it is in setup, customisation, and running it for one niche. Script avoids naming the hosting platform per series rules
+- Takeaway: validate like Packager — live the pain, confirm it in forums, give the smallest version away where those buyers gather, and only charge once strangers ask for more
+
+---
+
 ## November 29, 2026 — Startup Tech — Sunday, November 29, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-73a316da-9a0e-4032-afc7-5995e6f9f75f.mp3
