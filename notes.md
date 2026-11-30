@@ -4,10 +4,10 @@ Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest firs
 
 ## November 30, 2026 — Startup Tech — Monday, November 30, 2026
 
-- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-10b772c8-cd03-4c63-b487-dad968ec958b.mp3
-- Length: ~10 minutes
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-9b06d0c0-c683-4f44-9637-1a5a4605dac5.mp3
+- Length: ~9 minutes
 - Transcript: [transcripts/2026-11-30.md](transcripts/2026-11-30.md)
-- Summary: Packager's 0K/month Intune tool validated for free, 23 business opportunities from old problems, and ten open-source projects that replace paid software.
+- Summary: Jordan and Alex on Packager's sixty thousand dollars a month, twenty-three business opportunities, and ten open-source projects for builders
 
 - Starter Story (short listed Nov 27, 2026, plus detailed case-study breakdown): "How to validate $60K/month ideas" — Mark's validation lens: someone has almost certainly had your idea before, so judge whether you can build a better product or market better than the competition, and bet on organic short-form content; detailed case study: Thomas Mahony built Packager, a browser tool that packages and deploys apps into Microsoft Intune in one click, to about $60,000/month; he lived the pain as an IT admin (an hour or more per app), confirmed dozens of forum complaints, launched a free minimum viable product on Reddit for honest feedback, then charged $25/month; distribution after Reddit came from partnerships with Microsoft MVPs making demos for exactly his buyers; simple stack (no-code front end, serverless back end); used as the cold open
 - Greg Isenberg (post compiled Nov 23, 2026, via AGI Hunt summary): "23 biggest business opportunities right now" — thesis: use new technology to cut costs while solving old real-world problems, beyond AI software; AI-specific picks covered in depth today: AI for cloud-averse enterprises (hospitals, law firms, defense contractors that cannot upload confidential data; private deployment and local models), AI for government contracts (automating hundreds of pages of request-for-proposal paperwork so small businesses can compete), hyper-local news run solo, and pro-grade amateur sports (auto-highlights, stats, rankings); behaviour shifts behind the rest of the list: solo living near three in ten households, alcohol-free nightlife, pet economy, undigitised physical workplaces, outcome-based pricing; applied idea: a government-contract paperwork helper for one trade, done by hand for the first clients, setup fee plus a monthly retainer, then productise the checklist
