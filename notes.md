@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 01, 2026 — Startup Tech — Tuesday, December 1, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-ef246ff8-83a6-4dab-a8d9-68f37e801445.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-12-01.md](transcripts/2026-12-01.md)
+- Summary: Jordan and Alex on Oceans growing to about fifteen million dollars a year with zero paid marketing, how open source founders make millions giving software away, and a vibe coded business at ten thousand dollars a month
+
+- Starter Story (video listed Dec 1, 2026): "I Quit My Job & Accidentally Built A $10M Business" — Ian Myers built Oceans, a high-skill offshore outsourcing service (talent mostly in Sri Lanka, some in South Africa), first contract February 2022, $650,000 revenue in year one, about $15 million last year, profitable from the start, charges around $3,000-$4,000/month per placed person, growth entirely from referrals with $0 paid marketing; playbook: specialise by niche and charge a clear monthly price; used as the cold open
+- Greg Isenberg / Startup Ideas Podcast (Nov 30, 2026): "Open Source + AI is Creating Millionaires" — with Elie, founder of Inbox Zero and Rakazo; three buckets (packages, infrastructure, SaaS); open-source SaaS monetises via paid hosted versions (Rakazo $15/month, Inbox Zero $20/month, Papermark about €24/month and $4M/year, Postiz $5M/year); Inbox Zero makes tens of thousands/month, Rakazo about $5K/month in its first weeks with about 250 contributors; enterprise on-premise/support deals (large-end $10M contracts cited, Inbox Zero deals around $100K); Cal.com passed $7M/year while open then went closed over security; applied idea: build the open version of one closed expensive tool, charge $15-$25/month hosted plus support
+- The Next New Thing AI (Andrew Warner, Nov 23, 2026; uncovered deep-dive — the channel's newest, the Nov 27 open-source roundup, was covered Nov 30): "I vibe-coded a $10k/month business (this is my exact agent setup)" — a solo builder's agent arrangement around a vibe-coded business at $10,000/month; builder lesson: the arrangement of agents, human checks, and a clear monthly price is the business, not the tool alone
+- Takeaway: pick a model and write v1 on one page with the price decided first — Oceans-style niche service at a flat monthly price, or Elie-style free core with paid hosting and support
+
+---
+
 ## November 30, 2026 — Startup Tech — Monday, November 30, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-9b06d0c0-c683-4f44-9637-1a5a4605dac5.mp3
