@@ -2,6 +2,21 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 02, 2026 — Startup Tech — Wednesday, December 2, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-3374f963-7d1a-42a9-8bfb-6874325dbbd6.mp3
+- Length: ~7 minutes
+- Transcript: [transcripts/2026-12-02.md](transcripts/2026-12-02.md)
+- Summary: Posting in public built a fifteen thousand dollar a month software business, Greg Isenberg's playbook for selling booked jobs to Main Street trades, and a nine dollar tool built from online complaints.
+
+- Starter Story (Short, Dec 1, 2026, via TubeScout channel listing): "7 years of coding got him nowhere, posting on X helped him build a $15k/mo SaaS" — seven years of coding produced little until consistent public posting became the distribution engine for a software business making $15,000/month; used as the cold open
+- Starter Story (Short, Nov 30, 2026, via TubeScout channel listing): "Dude scaled his app to $40k/month without running a single paid ad" — a second organic-distribution case: an app scaled to $40,000/month with zero paid advertising; playbook across both: build small, post daily about the problem, one clear price, ads last or never
+- Greg Isenberg / Startup Ideas Podcast (Oct 26, 2026, uncovered deep-dive; Greg's newest Nov 30 open-source episode was covered Dec 1): "How to sell AI to Main Street (Full Playbook)" — with James Dickerson (Boring Marketing; owns Diesel Dudes, a mobile diesel repair business in Charlotte, North Carolina); 36.2 million U.S. small businesses, sweet spot trades doing $2M-$20M/year (roofing, plumbing, HVAC, restoration, tree removal); a roofer pays $228 per lead into a leaky page; a Boring Funnels search found 100 Dallas plumbers worth pitching; sell booked jobs and phone calls, not AI; audit for leaks (slow follow-up, missed calls, weak landing pages); Dream 100 outreach plus lumpy mail and local meetups; do the first one free for a case study; applied version: one trade in one city, one sample funnel, setup fee plus monthly fee for testing and reporting
+- The Next New Thing AI (Nov 7, 2026, via Side Hustle Intel summary): "Tiny Paid Web Tool" — an AI agent read complaints posted online by freelancers and small business owners, shortlisted five recurring problems, and built a one-page invoice tool that is free to use and charges $9/month for automatic payment reminders; featured creator reported first $9.60 with building, traffic, and checkout handled by the agent; the video's larger daily-income figure is unevidenced and was flagged as hype in the episode
+- Takeaway: find existing demand before building — post daily about one problem, audit ten local trades businesses for one leak, or collect five repeated online complaints and build the smallest tool for one of them
+
+---
+
 ## December 01, 2026 — Startup Tech — Tuesday, December 1, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-ef246ff8-83a6-4dab-a8d9-68f37e801445.mp3
