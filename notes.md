@@ -2,6 +2,21 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 03, 2026 — Startup Tech — Thursday, December 3, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-df3ed08d-ba95-4c18-a08b-51d2f26a8f69.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-12-03.md](transcripts/2026-12-03.md)
+- Summary: Cardinal Mason's 2.3 million dollar writing business, a no-code app making fifteen thousand a month, whether SaaS is dead, and API.market's agent play
+
+- Starter Story (video resurfaced in channel listing Dec 2, 2026): "I Made $2.3M Writing Like a 5th Grader" — Cardinal Mason, college dropout packing boxes at $10/hour, taught himself copywriting; first gig a music blog at 1.5 cents/word ($15 per 1,000 words); cold outreach to founders behind Instagram ads landed a $2,500/month retainer; freelance peak $48,000/month; then an email marketing agency at multiple six figures/year and Copy MBA, which made $1 million in 96 days; startup cost about $40 for a domain and a simple site; used as the cold open
+- Starter Story (recent video, crawled Dec 2, 2026): "I Can't Code. My App Makes $15K/Month" — Jonny, who had never written code, rebuilt an app (Stateshift) himself using Claude Code and Codex and marketed it with one creator; app makes over $15,000/month; playbook across both: one learnable skill or one rebuilt app, cold outreach or one creator for distribution, simple pricing
+- Greg Isenberg / Startup Ideas Podcast (Oct 29, 2026, uncovered deep-dive; Greg's newest Nov 30 open-source episode was covered Dec 1): "SaaS is dead?" — solo episode; per-seat SaaS (about $9.99-$29.99/seat) weakens as models like Opus 5.5, GPT-6 and Argon make tools easy to build; successor is "smart SaaS": give the tool away free to collect users, data and network effects, then charge for AI agents (by token or by outcome) and human services (by week or month); calorie-tracker example: free tracker, paid meal plans or a weekly human coach; SMB and prosumer tools trend free, enterprises still pay per seat; applied version: one narrow tool given away, one paid agent outcome, one human service tier
+- The Next New Thing AI (Andrew Warner interview with Shashank Agarwal, uncovered): "How to Build a $100K/Year AI Business With No Employees" — Shashank runs API.market, framed as a $100,000+/year business with more than 13,000 users, on an agent operating system where specialized agents handle public relations, LinkedIn, seller outreach, hiring, finance and project coordination; builder lesson: the business is the arrangement of agents around one marketplace, with the human setting direction and handling exceptions
+- Takeaway: pick the new stack in one page — a free or cheap front door (Mason's $40 start, a free tool), one paid outcome an agent delivers, and one human service tier on top; write the three prices before building
+
+---
+
 ## December 02, 2026 — Startup Tech — Wednesday, December 2, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-3374f963-7d1a-42a9-8bfb-6874325dbbd6.mp3
