@@ -2,6 +2,21 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 04, 2026 — Startup Tech — Friday, December 4, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-135f288f-7db7-496b-a67b-a88df42309ca.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-12-04.md](transcripts/2026-12-04.md)
+- Summary: Misha copies a proven app idea to fifty thousand dollars in twenty eight days, Greg Isenberg says voice AI is now a business at ten cents a call, and agents get reliable web data plus a security check.
+
+- Starter Story (Nov 29, 2026): "I Copied a Proven App Idea. Now I Make $50K/Month" — Misha spent a gap year on failed original apps (fitness app, TikTok Shop discovery tool), then built Stackr, a peptide tracker for GLP-1 users, in one week with Claude after downloading bloated incumbents Pep AI and Peptide Pal; stack about $320/month plus 1% of revenue each to Superwall and RevenueCat; founder-reported about $50,000 revenue over 28 days, about $23,000 MRR (yearly $60 subscriptions pushed first), 400-500 new users/day; distribution in phases: his own TikTok slideshows 2-3x/day to $10K/month, a virtual assistant to scale, expedited payouts reinvested next day instead of waiting two months, then UGC campaigns from $20K to $50K/month; used as the cold open
+- Greg Isenberg / Startup Ideas Podcast (Dec 3, 2026): "Voice AI is getting too good" — solo masterclass for non-technical builders; Google's new audio models (Gemini 3.8 Live speech-to-speech, Gemini 3.5 Transcribe, Gemini 3.5 Live Translate, Gemini 3.8 Flash TTS); roughly 10 cents for a 5-minute call (about 0.5 cents/minute listening, under 2 cents/minute speaking); stack layers: speech-to-speech models, real-time frameworks (LiveKit, Pipecat), managed platforms, testing companies that simulate calls; best practices: write for the ear, one question at a time, never leave silence, be openly AI; two startup ideas: AI Secret Shopper (agent calls business locations, scores performance, reports to owner) and camera-based repair triage (phone camera reads model numbers/error codes to cut wasted technician visits); idea test: voice already used, missed conversation costs money, narrow task with clear end, result lands somewhere useful
+- The Next New Thing AI (Andrew Warner interview with Caleb Peffer, surfaced Dec 1, 2026): Firecrawl — giving AI agents reliable web data (websites, databases, public records) for company research, lead finding and decisions; clean structured data instead of raw HTML; Firecrawl began as infrastructure built for the team's own earlier documentation-search product and became the company; builder lesson: web access is table stakes, reliability is the edge
+- The Next New Thing AI (recent video, surfaced Dec 1, 2026): Claude's official security skill — most builders ship agents without checking vulnerabilities; install the skill, ask Claude to run a scan, find the holes before someone else does; builder lesson: a security pass is part of the product for agents that browse, buy or book
+- Takeaway: run three checks before building — find a proven category and the one beginner confusion to remove, price one missed phone conversation against a roughly ten-cent agent call, and give any agent clean data plus a security scan before it touches a customer
+
+---
+
 ## December 03, 2026 — Startup Tech — Thursday, December 3, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-df3ed08d-ba95-4c18-a08b-51d2f26a8f69.mp3
