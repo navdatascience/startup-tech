@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 06, 2026 — Startup Tech — Sunday, December 6, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-1c07fa25-bedd-446c-b57a-18f3cff3ecdd.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2026-12-06.md](transcripts/2026-12-06.md)
+- Summary: George Lampropoulos repeats one playbook across three apps to about one hundred seventeen thousand dollars in twenty eight days, Greg Isenberg and Adrien Gaidon map the smaller doors into robotics, and the winding down of Lex warns that a feature alone is not a moat.
+
+- Starter Story (Nov 25, 2026): "I Built 3 Apps to $100K/month: This is My Playbook" — George Lampropoulos returned a year after Wrestle AI at $17K/month; three apps (wrestling, boxing, fitness) reported about $117K in last 28 days, about 50,000 downloads, about 11,000 paying users, about 90% annual subscriptions; playbook: instant-clarity UI test (hand it to your mom), launch with niche influencers (Wrestle AI influencers only to about $40K best months, collab posts first), then paid ads optimized for purchase events with at least $100/day testing (boxing about 8 creators but paid majority; fitness one equity-holding creator making creatives only), diagnose low revenue on downloads as a funnel problem and test price before onboarding; portfolio logic: wrestling seasonal Nov-Feb, boxing/fitness smooth it; used as the cold open
+- Greg Isenberg / Startup Ideas Podcast (Nov 23, 2026): "Robots are the new apps (and you're early)" — with Adrien Gaidon, co-founder and Chief Strategy Officer of Walden Robotics; robots now learn tasks from demonstrations and keep improving after deployment vs fixed programmed motions; smaller-founder openings around the big labs: scarce/access-privileged data, software tools for robotics teams, supply chain, teleoperation, insurance, narrow task robots (welding, gardening) bundling small tasks; deployment data is most valuable and must be earned by proving safety/value on real factory floors (Toyota among deployment partners named); pragmatic design: wheels + two-finger grippers for flat factory floors over legs/complex hands; learning robots gain value over time, opening outcome-based pricing; applied v1: start from privileged access (family business, trade, hobby), sell data or a narrow service to one team/factory at a clear monthly price before building a robot
+- The Next New Thing AI (Andrew Warner with Nathan Baschez, Oct 2026 interview): "Why Lex Is Winding Down" — Lex, an early AI writing product, winding down by end of 2026 per its founder; Andrew's framing: general assistants (ChatGPT, Claude) absorbed similar writing features; no single closing event, no exact cutoff or transition schedule given in the interview; builder lesson: a thin feature layer on a big model is not a moat — defensible assets are a deeply served audience, owned distribution, earned deployment data, or a finished service with responsibility for the result
+- Takeaway: write down the one thing your product owns that a bigger model release cannot copy overnight (niche audience, earned access/data, or a finished paid result); if it is only a feature, attach it to an audience, data source, or service, price one buyer/one job/one monthly price, and prove payment before building more
+
+---
+
 ## December 05, 2026 — Startup Tech — Saturday, December 5, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-8c66f9d7-5f19-4180-a0ba-b247d4374443.mp3
