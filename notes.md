@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 07, 2026 — Startup Tech — Monday, December 7, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-b28d58e7-2ec7-44cc-b2b0-b74ff0665b91.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-07.md](transcripts/2026-12-07.md)
+- Summary: Edwin's Levla habit-tracker RPG at twenty thousand dollars a month, Elie Steinbock on how open products make money with hosted subscriptions, and The Next New Thing's sixteen-launch roundup with Gemini seeing through a webcam.
+
+- Starter Story (Dec 6, 2026): "How I Built It: $20K/Month Mobile App" — Edwin built Levla, a habit tracker and to-do list that rewards completed habits/tasks with XP, coins and stamina for an in-app RPG character (adventures, monsters, crafted gear); founder-reported about $20,000/month; team went through every rival and kept hitting confusing UX and shallow game design, so built the one they wanted: both halves real (full tracker with timers/counters/streaks/reminders + a real RPG), no ads, no guilt trips; store signals: about 4.8 rating, 10,000+ Android installs, free to start; playbook: proven crowded category + one honest twist; used as the cold open
+- Greg Isenberg / Startup Ideas Podcast (Nov 30, 2026): "Open Source + AI is Creating Millionaires" — with Elie Steinbock, founder of Inbox Zero and Rakazo; open source sorted into packages (rarely earn directly), infrastructure, and full SaaS products; monetization is hosted convenience: Inbox Zero $20/user/month hosted (founder-reported tens of thousands/month), Rakazo $15/month (about $5,000/month in its first weeks of charging), Papermark cited at about €24/month; self-hosting can cost $20-$100/month plus security/upkeep, so hosted wins; Rakazo launched the day after a popular agent tool appeared and drew about 250 contributors soon after launch; enterprise/private deployments: $20/month x 400 seats is about $100K/year per customer, with much larger industry deals cited; prediction: tens of sub-5-person teams pass $1M ARR in 2027; applied v1: give a narrow tool away for trust/reach, charge $15-$20/month for the hosted version with support
+- The Next New Thing AI (Andrew Warner + Corey Ganim, Dec 3, 2026): "Gemini can see, Claude on your wrist, and all the top ai launches" — 16-item roundup: Gemini 4 Live seeing through a webcam (explains a space heater's controls live, developer preview, lower time to first audio than 3.8 Live); Meta Muse Charm pocket device at $299 limited US release; Claude on Apple Watch across all plans including Free (Enterprise off by default); Claude Projects team beta with a coordinator conversation splitting jobs into threads; ChatGPT Dots expanded worldwide on Plus/Pro/Business; agent approval cards (Say Less) turning agent decisions into quick human yes/no; event-triggered agent routines; founder receipts: Josh Pigford's First Index at $1M ARR in 66 days, Nevo David reporting Postiz at $503,745 revenue in November 2026
+- Takeaway: pick a category where people already pay, give away the front door and charge for convenience (hosted, supported, private), and earn one visible moment of trust (a live demo or a clear approval step) before asking for money
+
+---
+
 ## December 06, 2026 — Startup Tech — Sunday, December 6, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-1c07fa25-bedd-446c-b57a-18f3cff3ecdd.mp3
