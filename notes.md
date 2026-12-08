@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 08, 2026 — Startup Tech — Tuesday, December 8, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-fec770ed-df27-4897-8b2d-a7b0fe340775.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2026-12-08.md](transcripts/2026-12-08.md)
+- Summary: A screenshot tool hits twelve thousand dollars a month, Composio's growth lead explains how virality is a system, and an autonomous agent promises to grow your business.
+
+- Starter Story (Dec 5, 2026 listing): "How I Built It: $12K/Month Micro SaaS" — Dmytro Krasun quit his developer job two years ago and built ScreenshotOne, a website-screenshot automation tool, to about $12,000/month from about 280 customers; plans from $17/month; narrowed his idea space to API products matching his backend skills; first build took five months (perfectionism), first customer $7/month after weeks of promotion; SEO traffic arrived about five months after launch; server costs $3,000-$4,000/month, total expenses about $4,500, margins roughly 40-60%; churn cut from about 11% to about 7% via customer feedback and messaging; shrank free plan and raised paid tiers; used as the cold open setup
+- Greg Isenberg / Startup Ideas Podcast (Dec 7, 2026): "How to go viral (without getting lucky)" — with Victor Guo, Composio's head of growth; over six months his short-form creator + AI workflow system produced 350M+ organic views and 1M+ new users for Composio; virality as supply and demand; outlier = video vastly outperforming creator's follower count; weekly Outlier Finder workflow watching about 30 creators under 50K followers in tech/AI/productivity; formats expire as copycats pile in, speed wins; three ways to win: best version (often rawer), port a proven format to a new niche, or scale via creators (100 creators at 10% hit rate beat one at 90%); creator program: 100+ creators, 20,000+ videos, about $1 CPM; Claude used for outlier scanning and video editing; daily growth dashboard; choose reach vs depth before filming; applied v1: watch 30 small creators weekly, ship your version of an outlier format within days, pay for creator volume, judge each video on one goal
+- The Next New Thing AI (Andrew Warner, Dec 7, 2026): "This agent will grow your business" — 15-minute walkthrough of an autonomous agent named Victor shown managing ad spend, building CRM records, and growing SEO autonomously; episode framing in the show: the real product questions are limits, reporting, and human approval before money moves; builder lesson: inspection and approval are the product in autonomous growth agents
+- Takeaway: work all three layers — pick one boring job inside your strongest skill that a few hundred customers would pay a clear monthly price for, hunt one outlier content format this week and ship your version before it expires, and write down the approval step and report you need before any agent touches money or customers
+
+---
+
 ## December 07, 2026 — Startup Tech — Monday, December 7, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-b28d58e7-2ec7-44cc-b2b0-b74ff0665b91.mp3
