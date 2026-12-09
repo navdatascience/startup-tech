@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 09, 2026 — Startup Tech — Wednesday, December 9, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-3b7668c1-f601-4d0c-b5c3-c879345deae5.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2026-12-09.md](transcripts/2026-12-09.md)
+- Summary: A non-coder rebuilds an anxiety app to fifteen thousand dollars a month, the million dollar forward deployed engineer playbook, and local AI plus a review layer for coding agents.
+
+- Starter Story (Dec 2, 2026): "This Simple App Makes $15K/Month" — Johnny Miller had never written a line of code, rebuilt his anxiety app State Shift on his own using Claude Code and Codex, and grew it to over $15,000/month; app helps people rewire anxiety, rooted in his Nervous System Mastery training business; originally a collaboration with his friend George on design and development; recent months shot up to about $14,000-$15,000 monthly revenue on a subscription model; growth driven largely by a creator partnership (one creator chapter is the episode's growth focus); used as part of the cold open setup
+- Greg Isenberg / Startup Ideas Podcast (Oct 1, 2026, uncovered full course; Greg's newest Dec 7 viral episode was covered Dec 8): "Become a $1M/yr FDE (Full Course)" — with Voss, a forward deployed engineer; thesis "Don't Apply AI": slapping a model on broken workflows just makes broken workflows faster; value math: drive $5M-$25M of value and a slice is rational pay; five stages: process mapping, re-engineering, building, deploying, rolling out; day zero is the human API (interviews with the people who actually hold the process), then mining systems of record over 3-4 weeks; private-equity playbook: holding companies put FDEs inside people-heavy firms; Thrive cited with 35 engineers across 70 firms, tax returns 30% faster at 98% accuracy; applied v1: offer one fixed-scope deployment audit for one workflow in one firm, map it, rebuild one piece, price against measured value
+- The Next New Thing AI (Andrew Warner + Adam Brakhane, Dec 4, 2026): "Free local AI, Google design, email with your agent, and the top 10 tools of the week" — three ways to run AI locally: a private AI server for other devices, PocketPal for offline AI on a phone, and Ollama for running models on a computer; then tools for builders: Plannotator to approve a coding agent's plan before it builds, Google Stitch skills for design, modern web guidance for agents, an Alibaba code reviewer, a Last 30 Days research skill, and Chrome tools to watch an agent's result run in a real browser; strongest workflow combines three checks: approve the plan, give the agent current web guidance, then watch the result run; builder lesson: local control plus a human review layer is becoming the default stack
+- Takeaway: combine all three — ship the first version with AI help even if you cannot code, sell deployment and process repair rather than a model, and put a plan-approval and browser-check step between any agent and a customer
+
+---
+
 ## December 08, 2026 — Startup Tech — Tuesday, December 8, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-fec770ed-df27-4897-8b2d-a7b0fe340775.mp3
