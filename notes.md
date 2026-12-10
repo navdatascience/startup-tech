@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 10, 2026 — Startup Tech — Thursday, December 10, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-b8fc9095-77a9-4707-bcc4-77a0090f553a.mp3
+- Length: ~11 minutes
+- Transcript: [transcripts/2026-12-10.md](transcripts/2026-12-10.md)
+- Summary: Berkan Cesur's Sound Boost hits 5K/month after removing signup friction, Kenshi Arasaki reaches an 0M run rate with nine AI agent departments, and a second-model review workflow from The Next New Thing.
+
+- Starter Story (Dec 9, 2026): "How I Built It: $45K/month AI Micro-SaaS" — Berkan Cesur built Sound Boost, an AI studio for musicians (master tracks via plain-text prompts, split songs into stems, create music videos); founder-reported about $46,000 revenue in the previous 30 days, close to $38,000 MRR, close to 250,000 users, about 3,200 paying subscribers; first $80,000 took 21 months, next four months brought $165,000; turning point was removing the registration step before mastering so musicians could upload and judge the result first; earlier Product Hunt and Reddit launches had not broken through; stack: Python + Next.js, Hetzner hosting, Mac mini server running the mastering engine, three RTX 5090 GPUs for stem splitting, spend on video models
+- Greg Isenberg / Startup Ideas Podcast (Dec 9, 2026): "Build a 1-Person Business with AI Agents" — Kenshi Arasaki (Vancouver) grew his app from zero to an $80 million run rate in seven months with three people; nine virtual departments run on cloud servers and take instructions through Slack, from customer support to an agent whose job is to build new departments; each department earns autonomy through feedback, human gates loosen as trust grows; episode covers agent memory design, cloud infrastructure and costs, choosing AI-suited products; growth via performance-based paid distribution and high-volume creative testing; applied v1: build one department (e.g. support), human approval gate for two weeks, corrections become memory, loosen the gate only after ten correct runs, small fixed test budget across ten ad/landing versions
+- The Next New Thing AI (Andrew Warner + Quinn Leng of Kylon, Dec 5, 2026): "Gemini Neon Can Do This?!" — Gemini 4 Neon demos: inferring a rental property's layout from listing photos, building it in Blender and animating a camera fly-through (about 21 minutes); inspecting a sample recording and changing capture settings in OBS Studio through its built-in WebSocket controls; editing footage so cuts land on a music track; animal-cell explainer animation; the workflow worth stealing: invite a second model (Neon) into an existing Claude Opus thread to challenge the diagnosis — it flagged five gaps per Leng, unverified on the spot; Kylon shared rooms give teammates and agents one thread for request, context, files and result; paid developer pricing noted at $3 per million input tokens and $15 per million output tokens, Leng reported about half the cost in his tests; builder lesson: one model works, a second model reviews against the brief, a human signs off before customer impact
+- Takeaway: combine all three — remove one step between your customer and the first result they can judge, give one agent one narrow department with a gate that loosens after ten correct runs, and have a second model review the output against the original brief before anything ships
+
+---
+
 ## December 09, 2026 — Startup Tech — Wednesday, December 9, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-3b7668c1-f601-4d0c-b5c3-c879345deae5.mp3
