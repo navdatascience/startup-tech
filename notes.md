@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 11, 2026 — Startup Tech — Friday, December 11, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-efaac626-ad98-4fd0-ad3e-641bd1f5c38f.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-11.md](transcripts/2026-12-11.md)
+- Summary: Journable's Android-first path to eighty thousand dollars a month, how agent departments earn autonomy, and Claude Explore, Canva Cora, and the week's new builder tools
+
+- Starter Story (Mar 25, 2026; most recent uncovered full case study — channel's newest Dec 9 video was covered Dec 10): "I Built a $100K/Month Android App" — Steve Hoyek bootstrapped Journable, an AI calorie counter (type a sentence or snap a photo; app returns ingredients, portions, calories, macros); founder lost 45 kilos himself (125 to 80) tracking calories; founder-reported $125,000 revenue in past 28 days, about $80,000 MRR, just under $1M ARR, 30,000+ active subscribers, about 40,000 total, close to 1M Android downloads; about 80% of users and revenue from Android; under $1,000/month 18 months earlier; Google Ads all-time spend just under $500,000 with roughly equal directly attributed revenue (ads ~break-even, profit from renewals); cited data: iPhone users cost about 4x more to reach via ads yet convert only about 20% better; playbook: attribution first, install campaigns for data, creative iteration, Play Store listing as the biggest ad creative, then subscriber-targeted campaigns scaled in controlled jumps
+- Greg Isenberg (Dec 10, 2026, two follow-up videos): "How to train your AI Agents" and "Each Agent Department has 5 core parts" — deep dive on the Kenshi Arasaki agent-department system (headline covered Dec 10); each department built from five core parts; operating ideas: feedback (every human correction fed back), memory (correction log becomes the department's memory), and daily cost tracked like a salary line; autonomy is earned — human gate loosens only as the track record builds; applied v1: one narrow department (e.g. the ten repeat inbox questions), one-sentence job, limited documents, two weeks of human approval with corrections written back, daily cost in dollars, promotion rule of ten correct runs in a row before simple answers send alone; pricing lesson: charge for finished work, not agent access
+- The Next New Thing AI (Andrew Warner + Corey Ganim, Dec 10, 2026): "Claude's new free app store, free Grok, copy any video, and more" — Claude Explore (beta, Dec 9): browse and reuse artifacts coworkers shared (dashboards, calculators, small apps), one click "make your own" private copy; framed as an app store for your team's own tools; Canva Cora (Dec 8): single agent taking whole projects in the editor (campaign, week of social posts, website, presentation), everything fully editable, Canva says the rebuild cut AI delivery cost up to 95%; recording earbuds whose case records calls and conversations with transcription, speaker ID and meeting summaries via a companion platform; reference-to-video tools that remake a reference video's style/motion keeping characters and products consistent across shots; builder lesson: editable output beats one-shot generation, and in-tool distribution (explore pages, shared libraries) now does the work a launch used to do
+- Takeaway: distribution is a design decision — write down where a stranger first meets your product, what it costs to run for one day, and what a happy user can reuse or share without asking you; any blank sentence is your next task
+
+---
+
 ## December 10, 2026 — Startup Tech — Thursday, December 10, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-b8fc9095-77a9-4707-bcc4-77a0090f553a.mp3
