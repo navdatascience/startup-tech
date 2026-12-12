@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 12, 2026 — Startup Tech — Saturday, December 12, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-0e15a112-a75f-4f57-81f2-e83b66b95a04.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-12.md](transcripts/2026-12-12.md)
+- Summary: Lemlist's path from one thousand dollars to a one hundred fifty million dollar valuation, how to make money with GPT-6.3 Astra, and ten new tools for running AI locally
+
+- Starter Story (Dec 9, 2026): "The Underdog: He Turned His Last $1,000 Into $150M" — Guillaume Moubeche started lemlist with his last one thousand dollars; cold outreach tool with personalized images in cold emails; company making about thirty million dollars a year and valued at over one hundred fifty million dollars in a secondary transaction, bootstrapped; early playbook included a forty-nine dollar lifetime deal that brought thousands of customers and roughly one hundred sixty thousand dollars gross in two weeks, plus community and building in public
+- Greg Isenberg / Startup Ideas Podcast (Dec 11-12, 2026): "GPT-6.3 Astra: How I'd Make Money With It" — with Alex Finn, recorded about three hours after Astra six point three launched; model with taste: twenty-four self-generated concept images became an extraction shooter game; a make me a ten million dollar business prompt produced a lemon soda brand with one hundred eight ad variants and a storefront, plus Seadrop, a three-dimensional concert seat preview pitched to venues at one thousand to three thousand dollars a month; persistent mode works up to twelve hours; Alex ran one hundred tasks for about two percent of his usage; lessons: prompt with questions, ambition and context are the new moats, target industries allergic to AI
+- The Next New Thing AI (Andrew Warner + Adam Brakhane, Dec 11, 2026): ten open projects for local AI, better interfaces and agents — Magnitude splits models across graphics memory, system memory and solid state storage; Basalt tuned for newer Nvidia hardware; Strata desktop app to manage local models; oMLX local server for Apple Silicon; OpenUI streams model output into registered charts, forms and tables; OpenWorker, Andrew Ng's local-first desktop coworker; Awesome Design MD design rule files; Infisical secrets with an agent vault that brokers approved requests without putting the real key in the agent's context; LangBot for bots in group chats; lesson: pick a local runner by hardware and workload, measure time to first token, keep permissions scoped
+- Takeaway: trade short-term money for distribution and feedback when you are early, prompt the newest model with questions and ten times more ambition, and run one narrow local test this weekend measuring speed on your own hardware before you trust it with real work
+
+---
+
 ## December 11, 2026 — Startup Tech — Friday, December 11, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-efaac626-ad98-4fd0-ad3e-641bd1f5c38f.mp3
