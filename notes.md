@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 13, 2026 — Startup Tech — Sunday, December 13, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-5e6e8cf7-e536-4346-a151-6c98a9c418f4.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-12-13.md](transcripts/2026-12-13.md)
+- Summary: Sheets and Giggles sold before it existed, Gamma's agent harness lesson, and five open Grok Bot alternatives compared.
+
+- Starter Story (Dec 11, 2026 listing): "I Make $1M/Month From Bed" — Colin McIntosh built Sheets & Giggles, direct-to-consumer eucalyptus bedding; fired twice, laid off once; business model before product (brand identity map, financial model, channel/differentiation, breakeven per unit); category pick: large fragmented bedding market, weak brand loyalty, sustainability gap; sold before building with a $100 sheet set offered at $69 to early signups; 11,000 emails in about seven weeks testing landing page/ad variants; day-one math backwards (3% of 10,000 = 300 orders at ~$100); $45,000 day one, ~$284,000 preorder campaign; first million-dollar month about $1.2M roughly 25 months after first box shipped (Nov 2020); polarizing brand voice aiming to annoy at least 20% of people; answered every comment/email personally for years
+- Greg Isenberg / Startup Ideas Podcast (Oct 28, 2026, uncovered deep-dive; newest Dec 12 Astra episode covered Dec 12): "Stop building AI wrappers. Start building agent harnesses." — with Jon Noronha, co-founder/CPO of Gamma; Gamma rebuilt as a creative agent, roughly $100M ARR; one finished presentation can involve roughly 20 models and about 200 calls; harness = tools, inspection of own work, rules for asking the human, finished delivery vs wrapper prompt-in answer-out; taste outweighs evals in creative work; fast mode test lost to good friction; openings in subjective non-coding jobs (Slack agent that learns your voice, couch shopping fit checker); edge options: distinct vision moved on faster, proprietary data, niche judgment; applied v1: vertical finished-output harness (real estate listing decks / investor updates), price per finished outcome not per prompt
+- The Next New Thing AI (Andrew Warner + Samuele Onelia, Dec 12, 2026): five open Grok Bot alternatives compared — Agent Zero (most settings/tinkering), Hermes Agent (personal desktop workbench, memory, skills, schedules), Buzz (agents in team channels/threads), Rakazo and MausBot (Grok Bot-style assistant rosters, separate projects, model choice; each lists a $15/month option as checked Dec 12); key finding: where the work lives matters more than the model picker; check phone pairing/notifications; test one real recurring job end to end before migrating
+- Takeaway: write three sentences before building — who pays for what finished outcome, where the first 100 customers already gather, and the edge a model alone cannot copy; if the edge sentence is blank, collect emails/interview buyers first
+
+---
+
 ## December 12, 2026 — Startup Tech — Saturday, December 12, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-0e15a112-a75f-4f57-81f2-e83b66b95a04.mp3
