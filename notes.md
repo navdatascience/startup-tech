@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 14, 2026 — Startup Tech — Monday, December 14, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-d7602530-666b-4f35-a00d-15be8796f61b.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-14.md](transcripts/2026-12-14.md)
+- Summary: Five tiny Mac apps doing around ten thousand dollars a month with no subscriptions, Greg Isenberg on mining groups and marketplaces with a personal agent, and Hermes Agent 1.0 leaving beta.
+
+- Starter Story (Dec 13, 2026): "I Make $12K/Month From 5 Tiny Apps" — Asaf runs five Mac utilities (Dockflow, ExtraDock, ExtraBar, CoolDock, Shiori) with his sister Adi; founder-reported $8,000-$12,000/month from about 4,000 users, no subscriptions, one-time low prices; first app built in hours from a personal dock-switching annoyance, listed at $4.99, a few hundred users in week one via Reddit; cross-sell is the model (20-25% use more than one app); charge something not free for honest feedback; distribution one short video per app per day plus tips videos, Reddit participation before promotion, ExtraDock acquired via Reddit; recently reinvesting in Meta ads; thesis: building is easy, attention is scarce
+- Greg Isenberg / Startup Ideas Podcast (Oct 19, 2026, uncovered deep-dive; newest Dec 12 Astra episode covered Dec 12): "Making $$$ with Meta Muse AI" — personal agent mines Facebook groups, Marketplace, Instagram to match buyers and sellers; night nurses about $30/hour in Montreal demo; four levels: mine other people's platforms, own the cleaned trusted list off-platform, own the room (own group/page/storefront), build vertical software/agent; v1 one niche one city with screening rules and human vetting; success fee a few hundred dollars vs agency thousands; dedicated agent phone number about $15; durable value is the owned list/community, not agent access
+- The Next New Thing AI (Andrew Warner + Nick Vasilescu, Dec 13, 2026): customizing Hermes Agent 1.0 — Nous Research open agent harness out of beta, redesigned desktop/web app, multi-machine group chats (laptop, remote server, cloud in one thread), always-on mode, local-to-cloud migration, prompt caching cutting API spend roughly 15%, remote desktop control opt-in and off by default; model selection, skills, connectors, routines, secure credentials; customization and safe repeatable operation turn a demo into useful staff
+- Takeaway: charge for the first narrow version even at a tiny price, and write down the asset you will own when the cheap part gets copied — a cross-buying user base, a cleaned list and owned room, or configured agent routines and trust record
+
+---
+
 ## December 13, 2026 — Startup Tech — Sunday, December 13, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-5e6e8cf7-e536-4346-a151-6c98a9c418f4.mp3
