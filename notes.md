@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 15, 2026 — Startup Tech — Tuesday, December 15, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-a9df014b-ceb8-4bf8-8ef2-af2b014ed787.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2026-12-15.md](transcripts/2026-12-15.md)
+- Summary: Jordan and Alex on a one-person AI agency that sells the fix first, Castmagic's two-week launch to over one hundred twenty thousand dollars a month, and new Astra and security-audit tools for builders.
+
+- Greg Isenberg / Startup Ideas Podcast (Dec 14, 2026): "Start 1 Person AI Agency in 2027 ($100k/mo+)" — Nick from Orgo; diagnose a business, solve its bottleneck up front with a permissionless project, sell a 30-day implementation (half up front), then rent managed AI employees; service-as-software vs $39/month tools, cited ~$1,500/month outcome pricing and ~$5,000/month for some SMB clients, claimed 70-90% gross margins (founder-reported, unverified); four factories (software, design, data, content); start with ~50 warm contacts; avoid commoditized receptionists/chatbots/automations, favor managed agent fleets, fractional AI operator, company brain, legacy-tool reverse engineering; used as cold open
+- Starter Story (most recent uncovered full case study; newest Dec 14 Short revisits Edwin/Levla covered Dec 7): "They Make $1.4M/Year With AI" — Castmagic by Blaine Bolus, Ramon Berrios, Justin Tormey; podcast hosts turned show-notes/repurposing pain into product; first version in ~2 weeks for launch deadline; launch ~$350,000 and ~10,000 users (founder-reported); $1M ARR within 9 months, later >$120,000/month; pricing from ~$39/month with usage caps; distribution borrowed from launch platform plus creators/affiliates
+- The Next New Thing AI (Dec 14, 2026, two videos): Andrew Warner tests GPT-6.3 Astra on video editing, business research, website creation, and coding, flagging shortfalls — native audio/video perception enables recording-to-clip/lesson workflows, still needs checkpoints and human review; Cloudflare free SecurityAudit skill lets a coding agent run a multi-phase audit flagging only real risks with real impact instead of noise about intentionally public things
+- Takeaway: pick one known business, name its bottleneck in one sentence, send a finished sample fixing a small piece this week — proof first, sell responsibility
+
+---
+
 ## December 14, 2026 — Startup Tech — Monday, December 14, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-d7602530-666b-4f35-a00d-15be8796f61b.mp3
