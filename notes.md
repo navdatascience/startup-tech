@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 16, 2026 — Startup Tech — Wednesday, December 16, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-974fa8f1-3e8f-4376-ac9f-6d72d65d3fab.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-12-16.md](transcripts/2026-12-16.md)
+- Summary: A capped lifetime deal that launched Supergrow, a live Skydive voice-control demo, and Hyperagent's sixty million dollar bet on multiplayer agents.
+
+- Starter Story (Dec 15, 2026 listing): "I made $65K in 3 days (with ZERO audience)" — Devon, co-founder of Supergrow (LinkedIn personal-brand tool); launched with ~600/500 followers and 2-3 customers; capped 3-day lifetime deal on RocketHub at $79/$199/$299 tiers, ~300-user cap, 250+ lifetime buyers, $65,000 gross in 3 days, marketplace took 40% leaving ~$40,000; 10-15 happy buyers became ambassadors; now founder-reported >$19,000/month subscription revenue, 800+ recurring customers, 15,000+ monthly landing-page visits; playbook: borrow marketplace distribution in a short capped window, then convert to recurring revenue
+- Greg Isenberg / Startup Ideas Podcast (Dec 15-16, 2026): "ChatGPT's Skydive Just Changed How I'll Use My Computer" — Dan Shipper from Every demos Skydive live (voice-steered agent using the computer in real time, redirect mid-task vs older delegate-and-wait computer use); ~5 hours/week on the $100/month Pro plan makes it a hands-busy tool (cooking) not always-on deep work, dictation still better for ordinary work; works on existing human interfaces so builders ship nothing special; opportunity: own cross-tool workflows priced by outcome, with human approval for public/money actions
+- The Next New Thing AI (Dec 15, 2026): Andrew Warner and Alex McDonnell demo Hyperagent — multiple people and agents collaborating across iMessage, Slack, and shared workspaces; founder Howie Liu spun Hyperagent out of Airtable ~3 months earlier, announced $60M seed (Benchmark, Thrive Capital, Coatue, Greenoaks, Y Combinator) and Hyperagent 2.0 "multiplayer AI": hire agents into real roles, run them in group chats/calls, aggregated approvals inbox, agent chatter folded into summaries; waitlist-only, no public pricing or GA date; builder lesson: roles, permissions, and approval queues are the product
+- Takeaway: name your actual bottleneck — borrow an audience with one small capped experiment if distribution is the constraint, or voice-steer one repetitive workflow and time it; decide in advance which agent actions need a human yes
+
+---
+
 ## December 15, 2026 — Startup Tech — Tuesday, December 15, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-a9df014b-ceb8-4bf8-8ef2-af2b014ed787.mp3
