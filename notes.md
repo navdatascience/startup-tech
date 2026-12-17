@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 17, 2026 — Startup Tech — Thursday, December 17, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-360b758d-aebf-4e85-a506-a0e4cf6b75b6.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-17.md](transcripts/2026-12-17.md)
+- Summary: Jordan and Alex on a UGC farm that tripled a SaaS to a reported 150K a month, an agent-run directory earning sponsorship money, and seven open tools replacing paid subscriptions.
+
+- Starter Story (Dec 16, 2026): "My SaaS Makes $150K MRR: Here's My Exact Playbook" — Loic of Dropmagic, AI e-commerce store and ads tool; founder-reported growth from ~$40,000/month to $150,000/month in about a year via UGC farms; >60% of acquisition from user-generated short video; start with one niche creator on a $500-$800/month retainer for daily content plus view bonuses; replicate competitor hooks/formats (Farmspot for spotting formats); volume turns creative into a system
+- Greg Isenberg / Startup Ideas Podcast (Dec 16, 2026): "Making $$$ with AI Agents + MicroSaaS" — Alex Finn's agent-run directory of AI agent use cases; Grok Bot agent builds, markets, and improves it; ~$1,800 last month, ~6,000-subscriber newsletter, ~25 minutes of owner time total; applied v1: narrow-niche directory plus daily newsletter, sponsors as buyers, few-hundred-dollar sponsor slot test; moat is audience/email list, not the agent
+- The Next New Thing AI (Dec 16, 2026): Andrew Warner's seven open-source subscription replacements — Pocket TTS (ElevenLabs), V2 agent video editing (CapCut), PhotoCraft (Photoshop), Fluid Voice private dictation/meeting notes (Wispr Flow), Freefall computer control, AFFiNE (Notion), SignuDoc e-signatures (DocuSign); control and privacy over savings; test one at a time with a fallback
+- Takeaway: run the smallest version of one distribution machine for seven days — one daily creator, one agent-run niche digest, or one open-tool swap — small, capped, and measured
+
+---
+
 ## December 16, 2026 — Startup Tech — Wednesday, December 16, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-974fa8f1-3e8f-4376-ac9f-6d72d65d3fab.mp3
