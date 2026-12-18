@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 18, 2026 — Startup Tech — Friday, December 18, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-9e46c71e-db7f-410f-9233-a4be2f69738c.mp3
+- Length: ~7 minutes
+- Transcript: [transcripts/2026-12-18.md](transcripts/2026-12-18.md)
+- Summary: Voicy's search-driven dictation business, agent pain-point mining for micro-tools, and Claude's free dictation in the newest AI roundup.
+
+- Starter Story (Oct 14, 2026; most recent uncovered full case study — Dec 17 Short revisits George's 3 apps covered Dec 6, Dec 16 videos revisit Loic/Dropmagic and Sound Boost covered Dec 17 and Dec 10): "I built this app for my dad. Now it makes $18K/month" — Kourosh Ghaffari built Voicy, dictation that types into any text field; founder-reported ~$11,000/month recurring revenue, $16,000-$20,000/month total including lifetime deals, ~2,500 daily active users, ~1,400 active subscriptions; pricing $8.49/month, $82/year, $260 lifetime, 30-minute free allowance; launched as a browser extension in ~2 weeks, first 100 users from the store, then Reddit; ~200 blog posts, ~30 landing pages, site in 4-5 languages, ~90% of revenue from search/AI search vs funded rivals; overlooked audience of older adults and people with disabilities, 20% disability discount on request
+- Greg Isenberg / Startup Ideas Podcast (Dec 18, 2026 clip): "My Grok Bot finds me Business Ideas 24/7" — agent swarm scans Reddit, Etsy and other sites for repeated questions; hundreds of bakers asking how to price a cake triggered an agent-built cake pricing calculator; applied v1: ingredient/labor/margin calculator plus sendable quote for home bakers, $5/month, portfolio of 4-5 mildly successful micro-tools; no conversion numbers yet, distribution and trust remain the gap; validate by counting the repeated question and pricing before building
+- The Next New Thing AI (Dec 18, 2026): "Free Suno alternative, Skydive use cases, Claude's free agent" — newest roundup; verified context: Anthropic Quick Write dictation beta (Dec 17) into almost any app/website, available to free and paid users, Claude voice mode now runs tasks while you talk, 50 languages up from 15; builder lesson: free challengers copy paid features within days, so audience, workflow fit, and distribution/search ownership are the durable assets (ties to Voicy)
+- Takeaway: mine one community by hand for fifty repeated questions, pick the one where people already spend or lose money, build the smallest paid answer (calculator/template/comparison page) with a real price, share it back where the question was found, measure payments not compliments
+
+---
+
 ## December 17, 2026 — Startup Tech — Thursday, December 17, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-360b758d-aebf-4e85-a506-a0e4cf6b75b6.mp3
