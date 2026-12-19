@@ -4,7 +4,14 @@
     <title>Startup Tech podcast</title>
     <link>https://muse.ai/podcasts/feed/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9</link>
     <description>Startup ideas, new AI tools, and founder stories from Starter Story, Greg Isenberg, and The Next New Thing AI — distilled daily.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 10:29:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:29:21 +0000</lastBuildDate>
+    <item>
+      <title>Startup Tech — Saturday, December 19, 2026</title>
+      <description>An abs-scoring app doing tens of thousands a month, a twenty-agent marketing team with evaluation loops, and new tools for agent builders.</description>
+      <pubDate>Sat, 19 Dec 2026 10:29:10 +0000</pubDate>
+      <guid isPermaLink="false">startup-tech-saturday-december-19-2026-2026-12-19</guid>
+      <enclosure url="https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-ffca7ac0-6e05-4e16-9b61-06a3a9900d6d.mp3" length="6379748" type="audio/mpeg" />
+    </item>
     <item>
       <title>Startup Tech — Friday, December 18, 2026</title>
       <description>Voicy's search-driven dictation business, agent pain-point mining for micro-tools, and Claude's free dictation in the newest AI roundup.</description>

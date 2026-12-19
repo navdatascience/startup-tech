@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 19, 2026 — Startup Tech — Saturday, December 19, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-ffca7ac0-6e05-4e16-9b61-06a3a9900d6d.mp3
+- Length: ~7 minutes
+- Transcript: [transcripts/2026-12-19.md](transcripts/2026-12-19.md)
+- Summary: An abs-scoring app doing tens of thousands a month, a twenty-agent marketing team with evaluation loops, and new tools for agent builders.
+
+- Starter Story (Oct 4, 2026; most recent uncovered full case study — Dec 18 Short revisits Filip/Bazzly covered Nov 26, Dec 17-16 revisit George and Loic): "This unbelievable app idea makes $50K/month" — Lino, college dropout, built AbMaxx, photo-based abs scoring/body-fat/training-plan iPhone app; founder-reported ~$55K/month tracking to $60K, ~16K downloads/28 days, 3,000+ paying subscribers; later verified data ~high-$40Ks trailing-30-day cash vs mid-$20Ks MRR, ~7,700 active subs mid-Dec — cash vs recurring distinction; threw away v1 after ~2 months prompting, rebuilt in ~1 month, >$7K first month; paid influencer deals left 5-10% margins, gave one fitness creator equity for investment + content (~$10K/month), then Meta/TikTok ads to 15-30; listed for sale since June ~$1M ask — wave vs asset
+- Greg Isenberg / Startup Ideas Podcast (Dec 18, 2026): "Grok Bot is scary good at marketing" — James Dickerson (Boring Marketer) connects Treg (one key/bill for marketing and sales APIs: scraping, SEO/AEO, enrichment, ads, social) via OAuth, Grok Bot builds ~20 specialist sub-agents in minutes; live ad spy pulled Meta ads from 11 DTC brands for ~6 cents; core idea is eval loops — publish, collect a week of performance, judge agent extracts statistically meaningful lessons into skills; applied v1: 3-agent managed service for small brands/agencies (competitor watch, creative briefs, scoring/playbook), $500-$1,000/month pilot test (our pricing, not episode's); moat is private what-worked record
+- The Next New Thing AI (Dec 18, 2026 evening): Andrew Warner + Adam Brakhane try Skydive alternatives (OpenSkydive slower, Freefall voice desktop with own model closest); Context Mode keeps large tool results out of coding-agent context, searchable; LangBot connects assistants to Slack/Discord/WhatsApp — test image attachments for support; Magnitude spreads model across GPU/RAM/SSD for local runs, fit vs speed caveat; clip-selection experiment still needed human hook taste
+- Takeaway: name the single score your product improves, the buyer, and the feedback/eval loop before building more features; collect ten real examples this week
+
+---
+
 ## December 18, 2026 — Startup Tech — Friday, December 18, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-9e46c71e-db7f-410f-9233-a4be2f69738c.mp3
