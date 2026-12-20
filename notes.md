@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 20, 2026 — Startup Tech — Sunday, December 20, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-0ed6b8b0-eb23-4858-bfc1-448f76b4b6df.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-20.md](transcripts/2026-12-20.md)
+- Summary: Jordan and Alex on Greg Isenberg's six-agent iPhone app playbook, Karl Hughes building Draft.dev to two point five million dollars in a three hundred buyer niche, and Lyria 4, Decisions API, Scarlet and V2 from The Next New Thing AI.
+
+- Greg Isenberg (Dec 18-19, 2026 guide, "How to build a 1 person $80M iOS app company with AI agents"; latest podcast Dec 18 covered Dec 19): six agents one folder, find neglected paid apps rating under 3.5 stars no update in 6 months, cluster 3-star complaints into one file driving build/tests/screenshots/hooks, complaint types price/breakage/experience, hard paywall median ~10.7% vs freemium ~2.1% day-35 conversion benchmark, approval gates for spend/publish/submit, 20-minute morning review; applied v1 scanner/habit/receipt fix top 3 complaints, clear trial, obvious cancellation
+- Starter Story (Karl Hughes, "He Built A $2.5M/Year Business In 2 Years", originally Oct 4, 2023, resurfaced in Dec 15, 2026 listings, most recent uncovered case study): Draft.dev technical content for developer-tool companies, ~300-400 qualified buyers, started 2020 no website, ~$2.5M annual revenue in 2 years, 6-7 staff hundreds contractors 54 countries, first 5-10 customers from network, 50-person keep-in-touch spreadsheet 2-3 reaches/week, asked what went wrong with previous providers, public work as proof, revenue declined when he left sales calls
+- The Next New Thing AI (Dec 17, 2026, Andrew Warner + Corey Ganim, 12 tools roundup): Google Lyria 4 section/instrument edits vs Suno first draft, Decisions API fixed-choice labels/scores for email routing refund-request vs refund-question distinction, label routes never releases money, Scarlet hand-adjust timeline vs V2 version history/compare edits, model benchmark vs correction-time judging
+- Takeaway: list a market small enough to name or read all 3-star reviews in an afternoon, write top 3 complaints, first fix, and price before building
+
+---
+
 ## December 19, 2026 — Startup Tech — Saturday, December 19, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-ffca7ac0-6e05-4e16-9b61-06a3a9900d6d.mp3

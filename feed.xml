@@ -4,7 +4,14 @@
     <title>Startup Tech podcast</title>
     <link>https://muse.ai/podcasts/feed/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9</link>
     <description>Startup ideas, new AI tools, and founder stories from Starter Story, Greg Isenberg, and The Next New Thing AI — distilled daily.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 10:29:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:28:52 +0000</lastBuildDate>
+    <item>
+      <title>Startup Tech — Sunday, December 20, 2026</title>
+      <description>Jordan and Alex on Greg Isenberg's six-agent iPhone app playbook, Karl Hughes building Draft.dev to two point five million dollars in a three hundred buyer niche, and Lyria 4, Decisions API, Scarlet and V2 from The Next New Thing AI.</description>
+      <pubDate>Sun, 20 Dec 2026 10:28:38 +0000</pubDate>
+      <guid isPermaLink="false">startup-tech-sunday-december-20-2026-2026-12-20</guid>
+      <enclosure url="https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-0ed6b8b0-eb23-4858-bfc1-448f76b4b6df.mp3" length="8340068" type="audio/mpeg" />
+    </item>
     <item>
       <title>Startup Tech — Saturday, December 19, 2026</title>
       <description>An abs-scoring app doing tens of thousands a month, a twenty-agent marketing team with evaluation loops, and new tools for agent builders.</description>
