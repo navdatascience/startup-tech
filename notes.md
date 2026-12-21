@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 21, 2026 — Startup Tech — Monday, December 21, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-e126da62-684d-47a5-ad78-f2ccba4f7c28.mp3
+- Length: ~7 minutes
+- Transcript: [transcripts/2026-12-21.md](transcripts/2026-12-21.md)
+- Summary: A portfolio of small bets: Alex Lieberman's holding company and StoryArb, Greg Isenberg on micro businesses versus one big asset and the better-model filter, and local AI tools from The Next New Thing.
+
+- Starter Story (resurfaced in Dec 11, 2026 listings): "The Multipreneur: He's Building A $10M Portfolio of Income Streams" — Alex Lieberman, Morning Brew co-founder, personal holding company goal of a dozen-plus bootstrapped businesses over 5-10 years, CEO of none; StoryArb ghostwriting agency for B2B executives, validated by one post drawing ~25 replies, staffed with two ghostwriters in a shared chat, then a full-time CEO; reported 12 clients at $7,000/month, over $1M annualized, 2 full-time staff plus 3 freelance ghostwriters, 30-35% margins, retention goal ~10 months
+- Greg Isenberg (Dec 18, 2026 clips): "Better cash flowing asset: real estate or micro businesses?" — 22-23-year-old fast-food worker with rental-property savings advised to test a few tiny automated businesses first at roughly $200/month in model costs before concentrating capital, not financial advice; "Does your business get better with AI?" — photo-editing wrappers died as native apps improved, build where better models improve the service (search/AI-answer visibility example); applied v1: local-service-business visibility audit, 3 fixes/month, our $300/month test price for first 5 clients, then hire an operator
+- The Next New Thing AI (Dec 11, 2026, Andrew Warner + Adam Brakhane): "Easy local AI on any computer" — ten trending open-source projects, pick local runner by hardware and time one real task; Magnitude SSD offload, Strata desktop model comparison, Basalt for supported newer Nvidia hardware, oMLX local server on Apple Silicon; OpenUI charts/forms from model replies, OpenWorker local-first brief drafting, shared design-guide file; local for narrow checkable jobs, privacy guardrails with connectors
+- Takeaway: list three micro-business ideas testable at ~$200/month or less, apply the better-model filter, post one clear offer and count buyer replies before building
+
+---
+
 ## December 20, 2026 — Startup Tech — Sunday, December 20, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-0ed6b8b0-eb23-4858-bfc1-448f76b4b6df.mp3
