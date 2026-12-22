@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 22, 2026 — Startup Tech — Tuesday, December 22, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-57f21f90-894a-4a1a-9dbc-d96f4cc5ccdc.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-22.md](transcripts/2026-12-22.md)
+- Summary: Elia sells design taste to AI builders, Greg Isenberg and Louise de Sadeleer on the marketer skill of 2027, and Gemini Agent put to real work.
+
+- Starter Story (Dec 20, 2026): "I Built A Website That Made $95K in 45 Days" — Elia, 21, Switzerland, built UI Arc, a polished UI component library with a free MCP connector carrying design skills/guidelines so coding agents follow his taste instead of generic design; founder-reported ~$95K in ~45 days (~$2K/day, peak ~$6.5K day), $150/year or $250 lifetime (most choose lifetime), 73 subscribers / ~$14K ARR at recording — cash vs recurring distinction; part free, best components paid; distribution one channel (X screen recordings, ~600-person waitlist, launch video), no ads/influencers; cold open
+- Greg Isenberg / Startup Ideas Podcast (Dec 21, 2026): Louise de Sadeleer on shared public agent building-block libraries as the must-have marketer/sales skill for 2027 — paste a project link into Claude and ask what to do with it, vet stars/open issues/maintenance/requirements/paid-funnel risk before installing, share your own free tool to win customers (her video-clipping tool); starting points named: Superpowers, Taste Skill, UI UX Pro Max; applied v1: vetting-and-setup service for small marketing teams/agencies, 3 proven building blocks for one job plus one-page guide, our test price $1,500 setup + $500/month
+- The Next New Thing AI (Dec 20, 2026): "Gemini Agent: Can It Really Do Your Work?" — Andrew Warner watches Gemini Agent call a hotel, turn a long tutorial video into a step-by-step guide doc with its own screenshots, search Gmail pitches for sales leads, voice multitasking, live camera help, client onboarding; builder lesson: general agent owns mail/docs/calendar adjacency, startups own one end-to-end workflow with human approval for sending/spending/deleting
+- Takeaway: package one repeatable job's rules as a guide/skill an agent can follow, share a free version where buyers hang out, charge for setup and the better version, count payments not compliments
+
+---
+
 ## December 21, 2026 — Startup Tech — Monday, December 21, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-e126da62-684d-47a5-ad78-f2ccba4f7c28.mp3
