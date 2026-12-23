@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 23, 2026 — Startup Tech — Wednesday, December 23, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-e5999e3f-f7f0-4e80-b89e-91c74da1b73d.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-12-23.md](transcripts/2026-12-23.md)
+- Summary: Jordan and Alex on Savvy Nomad's boring-niche tax business, forty places to build in 2027, and screen-driving agents on your Mac
+
+- Starter Story (Dec 11, 2026 video, resurfaced Dec 20): "I Make $1.7M/Year In The Most Boring Niche Imaginable" — Bohdan "Bo" Drozdov and Jameson Rader, Savvy Nomad helps US citizens abroad stop paying state taxes they no longer owe; founder-reported ~$1.7M/year, ~$140K MRR, 1,400+ customers, team of 6, adding 120-150 customers/month, ~$10M customer state-tax savings claimed; origin Californian surfers abroad still paying California tax; Bo's earlier Taxarity marketplace shut down, one workflow done completely; onboarding shows likely savings beside cost before plans, most finish online part under an hour; three tiers basic/mid (most popular)/premium; price increase modelled, monthly revenue growth from ~$1K/month added to ~$4.5K/month added, margin funded content + Google search ads; cold open
+- Greg Isenberg (Dec 22, 2026 list of 40 opportunities for 2027): build for loneliness/IRL small groups, no-camera offline status, throwaway software for one trip/wedding/group chat, agents that spend money (spend controls/fraud/receipts), markets too small before (500 lobster fishermen example), software you own pay-once, 90% automated + 10% human sign-off, programmatic free tools (200 tiny calculators/templates for one niche) instead of blog posts; applied v1: 90/10 compliance paperwork for small property managers, agent collects/checks, human signs off, our test price $499/month per portfolio anchored to cost of doing nothing
+- The Next New Thing AI (Dec 19, 2026): "What Happens When ChatGPT Takes Over Your Mac?" — Skydive live screen streaming, own cursor, voice steering, starts step one while you explain step three; OpenAI-claimed ~11 min to ~2 min per standard desktop task at similar accuracy (vendor claim, labelled); pauses before sending/deleting, mouse movement retakes control, Mac only, higher paid tiers; builder lesson: screen agents automate apps with no API, startups own one supervised workflow with approval gates, audit trail, human sign-off
+- Takeaway: write one boring problem where cost of doing nothing is a known number, sketch smallest agent-plus-human-sign-off offer, price against that number not other software
+
+---
+
 ## December 22, 2026 — Startup Tech — Tuesday, December 22, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-57f21f90-894a-4a1a-9dbc-d96f4cc5ccdc.mp3
