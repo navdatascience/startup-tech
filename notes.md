@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 24, 2026 — Startup Tech — Thursday, December 24, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-f0440633-de79-4839-aab6-b76dffde6e71.mp3
+- Length: ~8 minutes
+- Transcript: [transcripts/2026-12-24.md](transcripts/2026-12-24.md)
+- Summary: Five one-time-purchase Mac apps averaging over eight thousand dollars a month, a five-asset setup for getting dangerously good with agents, and the approval rule that would have saved a leaked supplier email.
+
+- Starter Story (Dec 13, 2026 video, Dec 20 Short resurfaced it): "I Make $12K/Month From 5 Micro-Apps" — Assaf and sister Adi, five Mac utilities (Dockflow, ExtraDock, ExtraBar, CoolDock, Shiori), founder-reported average over $8,000/month with current month near $12,000, dashboard Jan 1–Nov 17 gross ~$108K / net sales ~$87,702, ~4,000 users, 20–25% multi-app cross-sell, one-time pricing only because Mac users resist subscriptions, first app built in hours at $4.99 with a few hundred users in week one, daily short videos + communities + modest recent Meta ads, one app bought and rebuilt, ~15 years experience and prior exit, costs undisclosed; cold open
+- Greg Isenberg / Startup Ideas Podcast (Dec 23, 2026): "Get dangerously good at AI Agents in 2027" — solo masterclass, same models so setup is the edge; five assets briefs/memory/skills/evals/taste; five-line brief (goal, context, done, avoid, check) plus ask up to five questions first, avoid lists already-rejected ideas, fix the brief not the draft; one-page memory files; skills written from a corrected session, never blank; evals from last 30 runs, ~20 examples, 3–6 pass/fail questions, different-model judge, overnight loop keeps only pass-rate gains; safety in code (read-only, draft-only, blocks); applied v1 agent-setup service for small marketing teams/agencies, our test price $1,500 setup + $500/month
+- The Next New Thing AI (Dec 22, 2026): "Can Claude Opus 5.6 Actually Do Your Work?" — Andrew Warner and Adam Brakhane; Matt Shumer supplier email leaked a provider switch in the subject line after sending, approval must cover subject/recipients/attachments and any post-approval edit returns for review; contrasting agent that drafted a tools-page update and asked before publishing; Opus explainer video kept visuals, human rewrote and re-voiced; coding wins with measurable targets (team preview prototype, slow screen ~6s to under 2s reported); hosts still prefer Astra for speed/footage and Gemini Neon for numeric goals; builder lesson assign jobs by checkability, keep send/spend/release human
+- Takeaway: write a five-line brief for one repeated job, run and correct it once, save corrections as a one-page skill, keep final send/publish human; count payments and pass rates, not compliments
+
+---
+
 ## December 23, 2026 — Startup Tech — Wednesday, December 23, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-e5999e3f-f7f0-4e80-b89e-91c74da1b73d.mp3
