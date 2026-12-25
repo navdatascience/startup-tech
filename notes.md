@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 25, 2026 — Startup Tech — Friday, December 25, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-6d258f1b-6f6c-4e1c-97b6-ee87b28bb3af.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2026-12-25.md](transcripts/2026-12-25.md)
+- Summary: A nineteen-year-old's niche video editor at roughly six hundred thousand dollars a month, agents making every visible playbook copyable, and Claude features that turn chats into personal apps.
+
+- Starter Story (Dec 23, 2026): "I Built an App That Makes $20K PER DAY" — Keoni Thornhill, 19, CutAI AI video editor for TikTok Shop affiliates/UGC creators; founder-reported ~$560-580K MRR summed from two dashboards ($276K + $379K, ~11,000 subscribers on one), ~$500K first month, day 1 ~$10K, day 11 first $30K day; ~$50/month, ~$700 annual, ~70% trial-to-paid claimed; margins ~90% infra, 60-65% after ads; built in public, 1,000-2,000 waitlist, slipped launch then relaunch; creator videos into TikTok ads $100 to $2,000/day budgets, $32K day; own a minute slice, expand upward; product copyable, distribution/brand is moat; cold open
+- Greg Isenberg (Dec 24, 2026 post; newest podcast Dec 23 covered Dec 24): reverse engineering anything with AI agents — everything visible will be taken apart, cost of understanding apps/onboarding/pricing/ads/viral formats toward zero; much of "product" was information asymmetry; value moves to distribution, trust, security, licenses, proprietary data, audience; applied v1 competitor teardown service for small brands/app teams, our test price $750 first teardown + $500/month weekly watch
+- The Next New Thing AI (Dec 23, 2026): Andrew Warner and Caleb Hodges, eight Claude features — custom Gmail Inbox Coordinator app sorting mail into five groups with unanswered count, direct-question-goes-to-top rule, keep send approval on; home screen widgets refreshing every 15-60 minutes; Quick write dictation vs write-for-me; voice mode document tasks; multiple Google accounts; QuickBooks batch review with human checking matches; Claude Duet always-on alerts with one interruption rule; builder lesson rules/approvals/trust are the product, interfaces are copyable
+- Takeaway: pick one narrow group you belong to, one hated repeated job, one assistant rule; smallest paid version sold where the group gathers; assume visible product gets copied, build niche/distribution/trust
+
+---
+
 ## December 24, 2026 — Startup Tech — Thursday, December 24, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-f0440633-de79-4839-aab6-b76dffde6e71.mp3
