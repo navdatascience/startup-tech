@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 26, 2026 — Startup Tech — Saturday, December 26, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-99121b04-750d-43f1-88e7-093bea14d35c.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-26.md](transcripts/2026-12-26.md)
+- Summary: A Pinterest pin tool doing over sixteen thousand dollars a month, Greg Isenberg's marketing engineer system, and shared team agents with roles and approvals.
+
+- Starter Story (Feb 5, 2026; most recent uncovered full case study — Dec 23 CutAI covered Dec 25, no newer upload found Dec 26): "I Make $16K/Month... Even In A Tiny Niche" — Nick, developer from Ukraine, built Blog to Pin, Pinterest automation that scans a website and generates/schedules pins; founder-reported a little over $16,000 MRR, 400+ active subscribers, ~10% churn, ~$39/month starter plus agency/enterprise tiers; origin was an AI cocktail blog where Pinterest drove traffic and manual pins took 5-10 minutes each, 5-10 pins/day needed; earlier AI apps made $0, lifetime-deal launch quiet, first paying customer ~10 days, then subscriptions; onboarding shows generated pins within ~1 minute before settings; treat first customers like your employer, same-day fixes; growth word of mouth, affiliates, search/AI recommendations; cold open
+- Greg Isenberg (Dec 23, 2026 playbook; newest podcast Dec 23 covered Dec 24): "How to Become a Marketing Engineer" — marketer runs campaigns, marketing engineer builds the system that finds/keeps customers; five layers bottom-up: data in one database, brain folder of six short docs (customers, offers, voice, opinions, failures), agents split Readers/Makers/Movers by trust with human review and hard limits on send/publish/spend, channels, measurement; applied v1 shared brain + weekly report + maker agent drafting next test, our test price $1,500 setup + $500/month for first clients (not Greg's promise)
+- The Next New Thing AI (Dec 15, 2026): "The only AI agents my whole team actually use" — Andrew Warner tours Hyperagent rooms, team shares agents with permissions/approvals; video made with Hyperagent, treated as tour not independent test; Hyperagent 2.0 unveiled Dec 15, company-reported $60M seed, spun out of Airtable ~3 months earlier by Howie Liu; multiplayer AI, agents hired into roles (lead follow-up, bookkeeping, scheduling), group chats/calls, role-based permissions, approval inbox and summaries; builder lesson job description + permissions + approval is sellable, visibility/steering is the product, no pricing/GA date in coverage
+- Takeaway: pick one repeated job already paid for, name buyer/finished state/never-without-approval rules (Readers/Makers/Movers), show finished work before settings, charge one real buyer
+
+---
+
 ## December 25, 2026 — Startup Tech — Friday, December 25, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-6d258f1b-6f6c-4e1c-97b6-ee87b28bb3af.mp3
