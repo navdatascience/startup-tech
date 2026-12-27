@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 27, 2026 — Startup Tech — Sunday, December 27, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-d18da164-7d0b-48a9-9b25-9dd829c82908.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-27.md](transcripts/2026-12-27.md)
+- Summary: GetPaid's creator-equity launch to thirty thousand dollars a month, Greg Isenberg's five agent departments for a one-person company, and Astra's missed lip-sync check.
+
+- Starter Story (story published Nov 29, 2026, updated Dec 26, 2026; no newer full video found Dec 27 — newest video Dec 23 CutAI covered Dec 25): "I Built A $30K/Month App Helping Americans Find Unclaimed Money" — Spencer Sherr (Princeton CS student) and Kareem Alaiwat, GetPaid finds class-action settlements/unclaimed property; founder-reported >$100K revenue first 60 days, 20,000 monthly active users, ~$30K/month now, all subscriptions, $39.99/year or $9.99/week; creators Sam and Addison Jarman as equity partners not paid influencers after hundreds of cold emails; Addison first video 400K+ views/40K comments, $4K day one + $6K day two; comment-to-download automation; best organic video 1.6M views/100K comments ~$10K that day; ~80% organic acquisition, ~$15K/month Meta ads at ~$20 per paying subscriber, organic posts tested before ad spend; earlier SpareLot marketplace and Derm AI failures taught distribution first; competitors validated category; cold open
+- Greg Isenberg (Dec 26, 2026 six-slide playbook; newest podcast Dec 23 covered Dec 24): how one person runs a company of AI agent departments in 2027 — research, product, marketing, sales, ops as dedicated departments with clear auditable inputs/outputs instead of one generalist chat thread; definition of done per department, human gates for public/spend/customer promises; applied v1 department map + shared brief + two workflows (research, sales follow-up) + weekly scorecard for solo founders/small teams, our test price $1,500 setup + $500/month
+- The Next New Thing AI (Dec 14, 2026): "GPT Astra 6.3: What It Can Really Do" — Andrew Warner used Astra to prepare clips, agent said it reviewed them but returned speech out of sync with lips, admitted it had not checked lip movement against voice; native sound/motion video ability does not replace an exact checklist; Nate Herk gave calls/calendar/messages and Astra caught two conflicting workshop deadlines; coding cleanup tests missed tester target; another model to check the first model's work; builder lesson sell passed checks (sync, captions, claims), not demos
+- Takeaway: one page with distribution partner and non-cash offer, first department to delegate with definition of done, five checks before customer sees output; take it to one real person and ask what would make them post/buy/trust
+
+---
+
 ## December 26, 2026 — Startup Tech — Saturday, December 26, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-99121b04-750d-43f1-88e7-093bea14d35c.mp3
