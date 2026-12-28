@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 28, 2026 — Startup Tech — Monday, December 28, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-10035b47-34b1-40d5-8616-02d91609b978.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-28.md](transcripts/2026-12-28.md)
+- Summary: Vidovo nears five million dollars by selling the managed outcome, Claude 3D Builds turns sentences into sellable objects, and Claude Explore makes the app free and the service the business.
+
+- Starter Story (Dec 27, 2026): "I Started This Business In College. It's About To Hit $5M ARR" — Elijah Khasabo, Vidovo creator marketplace (50,000+ creators); founder-reported ~$4.1M run rate late Nov 2026, $5M year target not yet booked; software subscription plus managed service launched Jan 2025 (Nov: ~$273K managed month-to-date vs ~$105-120K software month estimate); discovered agencies reselling his creator network at a markup, launched done-for-you arm; raised subscription $80 to $250/month and closed more deals, churn undisclosed; builds for creators first; cold open
+- Greg Isenberg / Startup Ideas Podcast (Dec 27, 2026): "Claude 3D Builds Will Create 1,000 Millionaires" — Claude 3D Builds beta on paid plans turns a sentence into a measurable model, physics simulation, and build plan; five buckets exact fit / broken part / thing that moves / one spot / gift for one person; tips: purpose+fit+method in first prompt, measure first, ask what it guessed, print riskiest piece first, real-life test load-bearing parts; three businesses: discontinued parts catalog, made-to-measure for one community, mechanical kits; applied v1 one discontinued part, our test price $39 plus shipping first ten buyers
+- The Next New Thing AI (Dec 10, 2026, Andrew Warner + Corey Ganim; newest Dec 23 covered Dec 25): "Claude's new free app store, free Grok, copy any video, and more" — Claude Explore public gallery of small apps, make-your-own cloning in plain English, install as desktop app, private team hubs; Klaviyo reportedly made 7,000+ such apps this year; no selling/checkout yet, beta, no mobile; builder lesson services around free artifacts: twenty apps for one industry, setup and upkeep, or use Explore as demand test
+- Takeaway: write the done-for-you version of one thing you make on one page, higher test price, ask one real person what would make them pay instead of doing it themselves
+
+---
+
 ## December 27, 2026 — Startup Tech — Sunday, December 27, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-d18da164-7d0b-48a9-9b25-9dd829c82908.mp3
