@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 29, 2026 — Startup Tech — Tuesday, December 29, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-8f817cf9-b427-4d59-ad0d-afe96933bc3c.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2026-12-29.md](transcripts/2026-12-29.md)
+- Summary: A thirty thousand dollar a month island community, marketing agents that install their own tools, and editable image layers for product visuals.
+
+- Starter Story (Sep 30, 2026; newest Dec 27-28 covered Dec 28/25, most recent uncovered full case study): "I Built a $30K/Month Business From a Remote Island (How I Work)" — Milly Tamati, Generalist World from a Scottish island of 191 people; founder-reported ~$30K/month, nearly $600K over 4 years, very small team; newsletter + paid community + job board + summer school + International Generalist Day for career generalists who do not fit a box; lifetime membership sliding scale ~$250/$500/$950 and featured job listings ~$250 per secondary summaries; daily personal LinkedIn posting, free type quiz pulled tens of thousands of subscribers without ads; beehiiv year-long partnership won by showing results, not waiting for permission; calm/content as number one measure, work done ~3 PM, decide the day you want then work backward to revenue
+- Greg Isenberg / Startup Ideas Podcast (Dec 28, 2026): "AI Agents for Marketing FULL COURSE (2027)" — Cody Schneider of Graphed; marketing tools becoming software a coding agent installs/runs/changes; UGC ad studio (research, 10 scripts, voice + avatar video), ad spy tool, lead enrichment table built in ~30 minutes, Slack marketing employee on a cloud computer, daily Google Ads agent turning off losers/promoting winners 80/20; agent needs live data stream + tool router + hosting; caveats: guest sells the infrastructure, demos not independent ROI, one demo bug (scripts failed to appear), Google Ads agent on dummy data, ~$3 AI avatar ad test is a claim; applied v1 niche weekly creative pack for home services, human approval, our test price $750 setup + $500/month first five customers
+- The Next New Thing AI (Dec 9, 2026; newest Dec 23 covered Dec 25, Dec 10-22 roundups covered): Nano Banana 3 exploration — object-level edits by tap/sketch/prompt leaving rest untouched, split flat image into background/objects/text layers with inpainting behind pieces, exact hex recolor, font-named text restyle, transparent backgrounds, editable vector export with live text, headline swap/product move with lighting adjusting, in-image copy translation; builder angle: product catalogs and ads become updatable assets, not re-rolled generations
+- Takeaway: one page — named group in their own words, one weekly marketing job with human approval before anything public, test price + first person to show; ask what would make them pay instead of doing it themselves
+
+---
+
 ## December 28, 2026 — Startup Tech — Monday, December 28, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-10035b47-34b1-40d5-8616-02d91609b978.mp3
