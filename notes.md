@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 30, 2026 — Startup Tech — Wednesday, December 30, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-c8100553-0551-497b-9c7a-e0ebaa24c0e1.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2026-12-30.md](transcripts/2026-12-30.md)
+- Summary: Jordan and Alex on a dating coach's two paid AI apps and pricing ladder fix, a repair agent that can see the appliance, and profiting from open source by selling hosting and support.
+
+- Starter Story (stories published Dec 24, 2026, updated Dec 29, 2026; newest Dec 29-28 uploads are clips of the Dec 23 CutAI case covered Dec 25, Dec 27 Vidovo covered Dec 28): "I Built A $12K/Month AI Wingman App For Dating Apps" and "I Acquired & Scaled An AI Dating Photo Tool To $30K/Month" — Vilenchik, FireTexts trained on 2,000+ of his own conversations, best months ~$12K founder-reported, two founders bootstrapped, co-founder Zach on profit share instead of $10-20K fee, growth from own 230K-subscriber channel + Apple Search Ads after a month building 1,000+ keywords; Unreal Photos averages ~$30K/month founder-reported, joined a month after launch, 50/50 partner buying outright with zero upfront, revenue slid to $15-18K when channel distribution dried up, affiliates get 50% of first month, pricing ladder fix Starter $19 to $49 with real extras on $99/$299 tiers moved mix from 90% cheapest to 60/30/10; cold open
+- Greg Isenberg / Startup Ideas Podcast (Dec 4, 2026 clip from Dec 3 voice AI masterclass; newest Dec 28 marketing course covered Dec 29, Dec 29-30 uploads are excerpts of it): "Startup Idea: Repair Agent that can see" — customer gets a text link after booking, points phone at appliance, voice agent reads model number sticker and error code, writes diagnostic note with likely fault and parts for technician, sometimes avoids a visit; buyer is repair business owners in one trade, pitch is unnecessary second trips; v1 browser link, one trade, photos attached, seen vs guessed labeled; per-completed-session pricing logic, our test price $15 per completed triage with readable model number and error code, free if session fails
+- The Next New Thing AI (Dec 8, 2026, Andrew Warner with Elie Steinbock; newest Dec 28 and Dec 23-16 roundups covered or repeats): "Playbook: Profit from Open Source" — Inbox Zero background email assistant; free core as distribution and trust, paid layer is hosted cloud subscription, premium team features, managed hosting, support packages; most users never self-host; license compliance and license choice as protection against larger hosts; adoption is not revenue without an adjacent paid layer designed before launch
+- Takeaway: three lines — who pays for what outcome, smallest paid version this week, pricing ladder in one sentence per tier; fix ladder if 90% pick cheapest, name second distribution channel, use newly possible capability timing
+
+---
+
 ## December 29, 2026 — Startup Tech — Tuesday, December 29, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-8f817cf9-b427-4d59-ad0d-afe96933bc3c.mp3
