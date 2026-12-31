@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## December 31, 2026 — Startup Tech — Thursday, December 31, 2026
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-7be26bd6-fc50-4a40-a45f-5c3fd5877e67.mp3
+- Length: ~7 minutes
+- Transcript: [transcripts/2026-12-31.md](transcripts/2026-12-31.md)
+- Summary: Flipify's solo reseller app, four hard-to-start AI bets for 2027, and Hermes Agent templates.
+
+- Starter Story (Dec 30, 2026): "How I Built It: $25K/Month Mobile App" — Sam, Flipify for resellers across Facebook Marketplace/Craigslist/eBay; founder-reported ~35K CAD/month (~$25K USD), up from 3-4K CAD at start of year, largely solo; $5 basic / $10 premium tier searching every minute, priced by watch list/speed; 80-90% organic traffic (word of mouth, search, AI assistants), no paid ads/influencers, focus on being referenced by AI tools; platform-access risk if a marketplace changes listings, defense is niche flipper community + multiple sources; cold open barrier test
+- Greg Isenberg / Startup Ideas Podcast (Dec 30, 2026): "The 4 Best AI Startup Ideas to Make $2,740/day in 2027" — Greg with Ras Mic; barrier-to-entry test (easier to start = better you must be); four bets: fine-tuning small models for companies (Brazilian law firm barred from frontier models, private machine, first fine-tune 82% vs base 97% then 100% after 8-9 data rounds, package hardware + monthly per-seat audits/updates), proprietary data in micro-niches (pharmacies, tractor financing; anonymize/package/license, revenue share), mobile apps for normies (social discovery, app as funnel to data/newsletter/sister apps, watch apps), hardware/physical products (scroll-stopping UGC, lower acquisition cost, fast prototyping); title figure is hosts' framing, not a guarantee
+- The Next New Thing AI (Dec 13, 2026, Andrew Warner with Nick Vasilescu; newest Dec 28 roundup repeats covered ground): Hermes Agent 1.0 local + cloud setup and client templates — chat app vs computer running agent vs model are separate choices; Orgo cloud computers (guest co-founded it, tour not independent test); skill = how to do a job, connector/tool = access to app/action; notes vault for procedures, memory provider, agent inbox, metered tools; remote access off by default, read/draft first, approval for sending/spending/deleting; budget cloud time + model usage + metered tools separately; sellable unit is a supervised template per client type
+- Takeaway: one page — buyer who cannot use the easy option (privacy/timing/trust/physical), one task, proof test, approval rule, smallest paid version (setup + monthly, or speed tier), show one real person
+
+---
+
 ## December 30, 2026 — Startup Tech — Wednesday, December 30, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-c8100553-0551-497b-9c7a-e0ebaa24c0e1.mp3
