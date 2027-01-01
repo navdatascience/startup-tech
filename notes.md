@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## January 01, 2027 — Startup Tech — Friday, January 1, 2027
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-e5a7f2d1-fb1e-474a-beb6-46be8c7926bb.mp3
+- Length: ~9 minutes
+- Transcript: [transcripts/2027-01-01.md](transcripts/2027-01-01.md)
+- Summary: LazyBooks and the trust lesson behind its growth, a voice secret shopper for multi-location businesses, and year-end agent tools that make proof visible.
+
+- Starter Story (story published Dec 8, 2026, updated Dec 25, 2026; newest Dec 30 video covered Dec 31): "I Built A $12K/Month AI-Powered Bookkeeping App For Small Businesses" — Chris Koerner with Justin Waite and Bryan Muller, LazyBooks QuickBooks alternative, $19/month up to 3 businesses, Plaid connection, AI category suggestion with one-click approval; launched Nov 9, 2026, founder-reported 648 paying users and ~$12,300/month recurring revenue four weeks in, no investors/employees; built in public since Aug 2025 video, beta Apr 2026; launch post ~316K impressions, 245 day-one replies; price accepted, bank-connection trust was the objection, bank data never stored not said loudly enough; newsletter 69 trial starts vs 13 from social links, hourly mention-scanning agent with hand replies, ~30 alternative-search blog posts, 40% lifetime affiliate, payroll top request; cold open
+- Greg Isenberg / Startup Ideas Podcast (Dec 3, 2026 masterclass; newest Dec 30 episode covered Dec 31, repair-triage idea covered Dec 30): "Voice AI is getting too good" — four-question test (voice already used, missed call costs money, narrow task with clear end, result lands in calendar/customer database); AI secret shopper for multi-location businesses, human phone shop ~$75 vs agent check under $1, weekly varied caller types, transcript scored against agreed checklist, free first-week shop-all-locations offer, per-location monthly fee then after-hours agent upsell; consent/recording rules, design for the ear; applied v1 our test price $99/location/month, first week free
+- The Next New Thing AI (Dec 28, 2026, Andrew Warner + Adam Brakhane year-end roundup; newest upload, prior Dec 23 covered Dec 25): agent tools that changed how they work in 2026 — proactive trigger-based agents bringing a shortlist instead of blank prompt, reusable saved skills (design rules, planning questions before building, diagram mapping who does what), fewer-words agent tool growing into token-savings company; builder lesson package house rules, charge for install/tuning/standing behind result, proof over promises
+- Takeaway: pick one trust moment, write safety promise in one plain sentence, prove it with a free check and one-click approval
+
+---
+
 ## December 31, 2026 — Startup Tech — Thursday, December 31, 2026
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-7be26bd6-fc50-4a40-a45f-5c3fd5877e67.mp3
