@@ -2,6 +2,20 @@
 
 Startup ideas, new AI tools, and founder stories with Mimi and Alex. Newest first. Sources: Starter Story, Greg Isenberg, and The Next New Thing AI on YouTube. Each entry links to the episode audio and its full transcript.
 
+## January 02, 2027 — Startup Tech — Saturday, January 2, 2027
+
+- Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-1455e066-8ddd-432c-96c1-0ec271ee5f24.mp3
+- Length: ~10 minutes
+- Transcript: [transcripts/2027-01-02.md](transcripts/2027-01-02.md)
+- Summary: A solo survey app past a million a year, going viral as supply and demand, and ten AI tools for owning the layer around the model.
+
+- Starter Story (case study updated Dec 2026; newest Jan 1 Short revisits the Dec 16 Dropmagic $150K MRR case covered Dec 17, Dec 30-31 uploads revisit Flipify/Vidovo covered Dec 31/28): "How I Built a $1M Ecommerce App" — Jason Zigelbaum, Zigpoll post-purchase/exit-intent surveys for Shopify stores, solo, no investors/employees; founder-reported ~$125K/month mid-2026 (~$1.5M run rate), 20,000+ stores, started 2018, ~2 years to traction funded by savings + side app; post-purchase "how did you hear about us" pulled by demand; distribution ~1/3 Shopify App Store, ~1/4 agency word of mouth, ~1 in 7 from AI assistants, search guides; pricing mistake overcharging agencies, moving integrations to standard plan raised revenue per account ~24% with no price increase; cold open
+- Greg Isenberg / Startup Ideas Podcast (Dec 7, 2026; newest Dec 30 episode covered Dec 31): "How to go viral (without getting lucky)" — Victor Gao, Composio head of growth; 350M+ organic views in 6 months, 1M+ new users, 100+ creators, 20,000+ videos, ~$1 per thousand views; viral = supply and demand, formats are markets and expire, outlier finder workflow with Claude scanning small creators; volume math 100 creators at 10% hit rate beat one expert at 90%; inexperienced creators, dedicated brand accounts, 1-3 videos/day, small base + performance bonus; applied v1 30-day format test for software firms, our test price $3,000 pilot + signup bonus; move formats from low-value to high-value niches; reach vs depth decided before posting
+- The Next New Thing AI (Jan 1, 2027, Andrew Warner + Adam Brakhane): "I Tried 100+ AI Tools. These 10 Are the Best" — own the layer around the rented model; T3 Code meta harness (one interface, models review each other), Tailscale private network between machines, Ollama local models for small repeat jobs only, OpenCode open core for custom harnesses, subscription routing proxy ending forced logouts, Paperclip task board losing to a project folder with skills/tools, local Whisper transcription, FluidVoice free offline dictation, Camoucat anti-detect browser on own laptop (plan replacement), provider rules differ on piping subscriptions into other harnesses, standing instructions file with preferred stack incl. typed database layer
+- Takeaway: name one dependency someone else controls (platform, format, model) and take the smallest step toward an owned alternative this week
+
+---
+
 ## January 01, 2027 — Startup Tech — Friday, January 1, 2027
 
 - Listen: https://muse.ai/podcasts/media/650408721490907/f30b964a-6511-4100-9934-5af026fd65f9/ep-e5a7f2d1-fb1e-474a-beb6-46be8c7926bb.mp3
